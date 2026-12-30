@@ -206,8 +206,7 @@ This project uses **file handling in Python** to store expense records instead o
 
 All expense information is saved in a plain text file named:
 
-```bash
-expenses.txt
+
 ```
 
 ### How It Works
@@ -292,13 +291,7 @@ They can be used for:
 - Handling different application or menu choices.
 - Displaying appropriate messages based on user actions.
 
-Example:
 
-```python
-if amount > 0:
-    print("Valid expense amount")
-else:
-    print("Please enter a valid amount")
 ```
 
 ### 4. File Handling
@@ -381,8 +374,10 @@ If you choose the MIT License, create a `LICENSE` file in the repository and inc
 
 ---
 
-**Author:** [Your Name]
+**Bhumika Rawat**
+**Status:** completed
 
 **GitHub:** [Your GitHub Profile](https://github.com/your-username)
 
 *Built as a hands-on project to practice Python fundamentals, file handling, and Streamlit application development.*
+**If you like this project, consider giving it a *star on Github!**
